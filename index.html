@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Coach Assistant</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="app-header">
+  <h1 id="app-title">Smart Coach Assistant</h1>
+  <p class="tagline">Personalized tips for fitness, nutrition, career, study, and wellness</p>
+</header>
+<main class="container">
+  <form id="coachForm" aria-labelledby="app-title">
+    <fieldset>
+      <legend class="sr-only">Choose coaching domain</legend>
+      <label for="categorySelect">Coach type</label>
+      <select id="categorySelect" name="category" aria-describedby="categoryHelp" required>
+        <option value="">Select a type...</option>
+        <option value="fitness">Fitness</option>
+        <option value="nutrition">Nutrition</option>
+        <option value="career">Career</option>
+        <option value="study">Study</option>
+        <option value="wellness">Wellness</option>
+      </select>
+      <div id="categoryHelp" class="help">Pick a domain to see relevant questions.</div>
+    </fieldset>
+
+    <section id="dynamicFields" aria-live="polite" aria-atomic="true"></section>
+
+    <div class="actions">
+      <button type="submit" id="generateBtn">Generate Tips</button>
+      <button type="button" id="clearDraftBtn">Clear Draft</button>
+    </div>
+  </form>
+
+  <section id="results" aria-live="polite" aria-atomic="true">
+    <h2>Your personalized tips</h2>
+    <div id="tips"></div>
+  </section>
+</main>
+<footer class="footer">
+  <small>&copy; 2025 Smart Coach Assistant</small>
+</footer>
+<noscript><div class="noscript">This app requires JavaScript enabled.</div></noscript>
+<script src="app.js"></script>
+</body>
+</html>
